@@ -1,0 +1,17 @@
+pet_id,name,animal_type,breed,age,owner,active
+P001,Bruno,Dog,Labrador,3,Ravi,True
+P002,Misty,Cat,Persian,2,Anita,True
+P003,Rocky,Dog,Beagle,5,Suresh,True
+P004,Coco,Bird,Parrot,1,Priya,True
+P005,Simba,Cat,Siamese,4,Arjun,True
+P006,Max,Dog,German Shepherd,6,Ravi,True
+P007,Snowy,Rabbit,Angora,2,Kavya,True
+P008,Leo,Cat,Maine Coon,3,Farhan,True
+P009,Bella,Dog,Pug,4,Anita,True
+P010,Kiwi,Bird,Budgie,2,Deepak,True
+P011,Oscar,Dog,Golden Retriever,7,Neha,True
+P012,Luna,Cat,Bengal,1,Vikram,True
+P013,Peanut,Rabbit,Dutch,3,Priya,True
+P014,Charlie,Dog,Indie,2,John,True
+P015,Tiger,Cat,Indie,5,Meghana,True
+P016,Lakshmi,Cow,White,20,Deeksha,False

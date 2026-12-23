@@ -1,0 +1,130 @@
+{
+  "A001": {
+    "pet_id": "P001",
+    "diagnosis": "Skin allergy",
+    "treatment": "Medicated bath",
+    "category": "Dermatology",
+    "medicine_charge": 200,
+    "treatment_charge": 400
+  },
+  "A002": {
+    "pet_id": "P002",
+    "diagnosis": "Routine exam",
+    "treatment": "General checkup",
+    "category": "Checkup",
+    "medicine_charge": 250,
+    "treatment_charge": 500
+  },
+  "A003": {
+    "pet_id": "P003",
+    "diagnosis": "Tartar buildup",
+    "treatment": "Teeth cleaning",
+    "category": "Dental",
+    "medicine_charge": 300,
+    "treatment_charge": 600
+  },
+  "A004": {
+    "pet_id": "P004",
+    "diagnosis": "Stomach upset",
+    "treatment": "Fluids and diet",
+    "category": "Digestive",
+    "medicine_charge": 350,
+    "treatment_charge": 700
+  },
+  "A005": {
+    "pet_id": "P005",
+    "diagnosis": "Leg wound",
+    "treatment": "Dressing",
+    "category": "Injury",
+    "medicine_charge": 400,
+    "treatment_charge": 400
+  },
+  "A006": {
+    "pet_id": "P006",
+    "diagnosis": "Skin allergy",
+    "treatment": "Medicated bath",
+    "category": "Dermatology",
+    "medicine_charge": 450,
+    "treatment_charge": 500
+  },
+  "A007": {
+    "pet_id": "P007",
+    "diagnosis": "Routine exam",
+    "treatment": "General checkup",
+    "category": "Checkup",
+    "medicine_charge": 200,
+    "treatment_charge": 600
+  },
+  "A008": {
+    "pet_id": "P008",
+    "diagnosis": "Tartar buildup",
+    "treatment": "Teeth cleaning",
+    "category": "Dental",
+    "medicine_charge": 250,
+    "treatment_charge": 700
+  },
+  "A009": {
+    "pet_id": "P009",
+    "diagnosis": "Stomach upset",
+    "treatment": "Fluids and diet",
+    "category": "Digestive",
+    "medicine_charge": 300,
+    "treatment_charge": 400
+  },
+  "A010": {
+    "pet_id": "P010",
+    "diagnosis": "Leg wound",
+    "treatment": "Dressing",
+    "category": "Injury",
+    "medicine_charge": 350,
+    "treatment_charge": 500
+  },
+  "A011": {
+    "pet_id": "P011",
+    "diagnosis": "Skin allergy",
+    "treatment": "Medicated bath",
+    "category": "Dermatology",
+    "medicine_charge": 400,
+    "treatment_charge": 600
+  },
+  "A012": {
+    "pet_id": "P012",
+    "diagnosis": "Routine exam",
+    "treatment": "General checkup",
+    "category": "Checkup",
+    "medicine_charge": 450,
+    "treatment_charge": 700
+  },
+  "A013": {
+    "pet_id": "P013",
+    "diagnosis": "Skin allergy",
+    "treatment": "Medicated bath",
+    "category": "Dermatology",
+    "medicine_charge": 200,
+    "treatment_charge": 400
+  },
+  "A014": {
+    "pet_id": "P014",
+    "diagnosis": "Skin allergy",
+    "treatment": "Medicated bath",
+    "category": "Dermatology",
+    "medicine_charge": 250,
+    "treatment_charge": 500
+  },
+  "A015": {
+    "pet_id": "P015",
+    "diagnosis": "Skin allergy",
+    "treatment": "Medicated bath",
+    "category": "Dermatology",
+    "medicine_charge": 300,
+    "treatment_charge": 600
+  },
+  "A016": {
+    "pet_id": "P001",
+    "diagnosis": "SKIN ALLERGY",
+    "treatment": "MEDICATED BATH",
+    "category": "Checkup",
+    "medicine_charge": 200,
+    "treatment_charge": 300
+  }
+}

@@ -1,0 +1,24 @@
+PETCARE CLINIC ACTIVITY REPORT - 2026-12-23
+
+Registered pets: 15
+Total appointments: 21
+Top 3 treated animal types:
+  Dog: 7
+  Cat: 5
+  Bird: 2
+Total revenue: Rs 13250
+Most common treatment category: Dermatology
+Average treatment cost: Rs 828.12
+Vaccinations overdue or due within 7 days:
+  P001 Bruno: Covid 19 on 1231-11-11
+  P001 Bruno: Rabies on 2026-12-13
+  P002 Misty: FVRCP on 2026-12-20
+  P003 Rocky: Rabies on 2026-12-23
+  P004 Coco: Polyomavirus on 2026-12-25
+  P005 Simba: FVRCP on 2026-12-28
+  P006 Max: Rabies on 2026-12-30
+Doctor-wise appointments:
+  Dr. Deeksha: 1 total, 0 completed, 0 scheduled, 1 cancelled
+  Dr. Khan: 6 total, 5 completed, 1 scheduled, 0 cancelled
+  Dr. Meera: 7 total, 5 completed, 1 scheduled, 1 cancelled
+  Dr. Rao: 7 total, 6 completed, 0 scheduled, 1 cancelled
